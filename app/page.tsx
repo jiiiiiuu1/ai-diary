@@ -245,7 +245,7 @@ export default function Home() {
 
                 <div className="mt-6 flex justify-end">
                   <button
-                    onClick={handleSave}
+                    onClick={() => handleSave()}
                     disabled={isSaving}
                     className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold text-white transition-all active:scale-95 ${
                       isSaving
